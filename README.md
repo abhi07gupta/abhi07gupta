@@ -1,28 +1,34 @@
 # Abhi Gupta
 
-Lead AI Engineer working on enterprise AI architecture, agentic systems, semantic intelligence and trustworthy AI adoption.
+**Enterprise AI technical leader and architect · Stockholm, Sweden**
 
-I am interested in the parts of AI engineering that become important once a prototype has to operate inside a real organisation: context, system boundaries, evaluation, integration, governance, ownership and change.
+I design the decision systems, semantic foundations, trust controls, and
+operating patterns that move AI from an impressive prototype to an accountable
+enterprise capability. My experience spans 18 years in technology, including
+13+ years across analytics, data science, machine learning, and AI, with work
+across Sweden, India, Belgium, and Spain.
 
-My background spans enterprise integration, analytics, production machine learning and enterprise AI. More recently, my work has focused on architecture and technical direction for emerging AI capabilities.
+## Current focus
 
-## Selected work
+- Enterprise AI architecture and system boundaries
+- Agentic AI with bounded autonomy and auditable controls
+- Semantic context, knowledge architecture, and explainable retrieval
+- Production AI engineering, evaluation, and operating readiness
+- Technical leadership, mentoring, and cross-functional decision-making
 
-- [enterprise-ai-architecture](https://github.com/abhi07gupta/enterprise-ai-architecture) — practical decision tools and architecture notes for enterprise AI work.
-- [trustworthy-agentic-ai](https://github.com/abhi07gupta/trustworthy-agentic-ai) — a reference model for bounded autonomy, evaluation, oversight and failure containment.
-- [semantic-context-demo](https://github.com/abhi07gupta/semantic-context-demo) — a compact synthetic example showing how structured context can change retrieval behaviour.
+## Public reference projects
 
-## Current themes
+| Repository | What it demonstrates |
+|---|---|
+| [enterprise-ai-architecture](https://github.com/abhi07gupta/enterprise-ai-architecture) | Executable decision canvas, readiness assessment, architecture review controls |
+| [trustworthy-agentic-ai](https://github.com/abhi07gupta/trustworthy-agentic-ai) | Policy-gated actions, approval boundaries, evidence checks, budgets, audit trail |
+| [semantic-context-demo](https://github.com/abhi07gupta/semantic-context-demo) | Graph-augmented retrieval, provenance, synthetic benchmark, explainable ranking |
 
-- Enterprise AI architecture and architecture decision-making
-- Agentic AI with explicit authority boundaries and human oversight
-- Semantic context and knowledge structures for enterprise AI
-- Production readiness, evaluation and responsible adoption
-- Technical leadership across engineering, architecture and business teams
+The repositories use synthetic, domain-neutral examples and do not disclose
+employer information or confidential implementations.
 
-## Elsewhere
+## Connect
 
-- [Website](https://abhi07gupta.github.io)
-- [LinkedIn](https://www.linkedin.com/in/abhi07gupta)
-
-The public examples here use synthetic or public information and intentionally avoid employer-specific implementation details.
+- [Portfolio](https://abhi07gupta.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/abhi07gupta/)
+- [Email](mailto:abhi07gupta@gmail.com)
