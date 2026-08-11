@@ -8,6 +8,10 @@ focuses on Enterprise and Product AI architecture, semantic context, trustworthy
 agentic systems, and the product and operating practices needed to run them in production. I have
 worked across Sweden, India, Belgium, and Spain.
 
+I help teams make architecture, Product AI engineering, agentic systems,
+semantic context, production quality, and technical leadership work as one
+delivery system.
+
 ## Current focus
 
 - Enterprise AI architecture and system boundaries
