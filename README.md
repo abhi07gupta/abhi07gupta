@@ -1,11 +1,11 @@
 # Abhi Gupta
 
-**Enterprise AI technical leader and architect | Stockholm, Sweden**
+**AI systems technical leader and architect | Enterprise and Product AI | Stockholm, Sweden**
 
 I am a Stockholm-based Lead AI Engineer with 18 years in technology, including
 13+ years across analytics, data science, machine learning, and AI. My work
-focuses on Enterprise AI architecture, semantic context, trustworthy agentic
-systems, and the operating practices needed to run them in production. I have
+focuses on Enterprise and Product AI architecture, semantic context, trustworthy
+agentic systems, and the product and operating practices needed to run them in production. I have
 worked across Sweden, India, Belgium, and Spain.
 
 ## Current focus
@@ -13,6 +13,8 @@ worked across Sweden, India, Belgium, and Spain.
 - Enterprise AI architecture and system boundaries
 - Agentic AI with bounded autonomy and auditable controls
 - Semantic context, knowledge architecture, and explainable retrieval
+- Product AI engineering across user need, integration, evaluation, feedback, and operation
+- Topology-aware, self-validating root-cause analysis for autonomous networks
 - Production AI engineering, evaluation, and operating readiness
 - Technical leadership, mentoring, and cross-functional decision-making
 
@@ -23,6 +25,7 @@ worked across Sweden, India, Belgium, and Spain.
 | [enterprise-ai-architecture](https://github.com/abhi07gupta/enterprise-ai-architecture) | Executable decision canvas, readiness assessment, architecture review controls |
 | [trustworthy-agentic-ai](https://github.com/abhi07gupta/trustworthy-agentic-ai) | Policy-gated actions, approval boundaries, evidence checks, budgets, audit trail |
 | [semantic-context-demo](https://github.com/abhi07gupta/semantic-context-demo) | Graph-augmented retrieval, provenance, synthetic benchmark, explainable ranking |
+| [autonomous-network-rca](https://github.com/abhi07gupta/enterprise-ai-architecture/tree/main/reference_apps/autonomous-network-rca) | Topology-aware hypotheses, evidence scoring, self-validation, abstention, human-controlled remediation |
 
 The repositories use synthetic, domain-neutral examples and do not disclose
 employer information or confidential implementations.
