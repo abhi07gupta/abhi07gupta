@@ -1,16 +1,17 @@
 # Abhi Gupta
 
-**AI systems technical leader and architect | Enterprise and Product AI | Stockholm, Sweden**
+**AI Engineering & Architecture Leader | AI Systems for Enterprises & Products | Agentic AI | Semantic Systems**
 
-I am a Stockholm-based Lead AI Engineer with 18 years in technology, including
-13+ years across analytics, data science, machine learning, and AI. My work
-focuses on Enterprise and Product AI architecture, semantic context, trustworthy
-agentic systems, and the product and operating practices needed to run them in production. I have
-worked across Sweden, India, Belgium, and Spain.
+Stockholm-based AI engineering and architecture leader with 18 years in
+technology and 13+ years across analytics, data science, machine learning, and
+AI. I combine software engineering depth, production delivery, and enterprise
+architecture judgement to build AI systems that must operate beyond the demo.
 
-I help teams make architecture, Product AI engineering, agentic systems,
-semantic context, production quality, and technical leadership work as one
-delivery system.
+My work connects system boundaries, semantic context, agentic AI, evaluation,
+human authority, integration, operations, and adoption. Experience spans
+enterprise and product AI across network operations, service, supply, finance,
+HR, IT, sales, developer, and knowledge workflows, including solutions used by
+200+ people across geographies.
 
 ## Current focus
 
@@ -37,5 +38,6 @@ employer information or confidential implementations.
 ## Connect
 
 - [Portfolio](https://abhi07gupta.github.io/)
+- [Public CV](https://abhi07gupta.github.io/assets/Abhi_Gupta_Public_Profile_CV_v1.0.pdf)
 - [LinkedIn](https://www.linkedin.com/in/abhi07gupta/)
 - [Contact](https://abhi07gupta.github.io/#contact)
